@@ -22,6 +22,7 @@ from  models.retinaface import RetinaFace
 from loopface.dilated_loop import DilatedLoopFace
 from loopface.loopcnn import LoopCNNFace
 from loopface.start_loop import PreLoop
+from loopface.untied_loop import UntiedLoopFace, PerLevelLoopFace
 
 
 class HaarBranch(nn.Module):
@@ -101,7 +102,13 @@ class LoopFaceNet(RetinaFace):
                         tie_levels=cfg.get('loopcnn_tie_levels', True),
                         tie_loops=cfg.get('loopcnn_tie_loops', True))
         elif cfg.get('loop'):
-            if cfg.get('loop_dilations'):
+            if cfg.get('loop_untied'):               # n different blocks, no weight sharing
+                self.loop = UntiedLoopFace(cfg['out_channel'], n_layers=cfg['loop_untied'])
+            elif cfg.get('loop_per_level'):          # one tied block per pyramid level
+                self.loop = PerLevelLoopFace(cfg['out_channel'],
+                                             train_L=tuple(cfg.get('loop_train_L', (1, 6))),
+                                             test_L=cfg.get('loop_test_L', 4))
+            elif cfg.get('loop_dilations'):
                 self.loop = DilatedLoopFace(cfg['out_channel'],
                                             train_L=tuple(cfg.get('loop_train_L', (1, 6))),
                                             test_L=cfg.get('loop_test_L', 4),
@@ -149,4 +156,4 @@ class LoopFaceNet(RetinaFace):
         if self.phase == 'train':
             return bbox, cls, ldm
         return bbox, F.softmax(cls, dim=-1), ldm
-
+    
