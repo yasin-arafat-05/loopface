@@ -66,3 +66,18 @@ cfg_mnet_loopcnn_ssh = dict(cfg_mnet, ssh=True, haar=False, loopcnn=True)
 # preloop 
 cfg_mnet_preloop     = dict(cfg_mnet, pre_loop=True)    # plain loop
 cfg_mnet_preloop_gru = dict(cfg_mnet, pre_loop=True, pre_loop_cell='gru')   # ConvGRU
+
+
+#
+# After reviewer review:
+#
+# train the model only with a fixed: L, 
+#
+# reviewer experiments
+cfg_mnet_untied4_nossh  = dict(cfg_mnet_loop_nossh, loop_untied=4, loop_train_L=(4, 4), loop_test_L=4)
+cfg_mnet_fixL4_nossh    = dict(cfg_mnet_loop_nossh, loop_train_L=(4, 4), loop_test_L=4)
+cfg_mnet_fixL1_nossh    = dict(cfg_mnet_loop_nossh, loop_train_L=(1, 1), loop_test_L=1)
+cfg_mnet_perlevel_nossh = dict(cfg_mnet_loop_nossh, loop_per_level=True)
+
+
+
