@@ -69,3 +69,7 @@ cfg_mnet_L0,runs/cfg_mnet_s1/final.pth,0,0.8873089689920075,0.8580329560447192,0
 cfg_mnet_L0,runs/cfg_mnet_s7/final.pth,0,0.8891142373804811,0.8592767279383747,0.6951478763531691,16.8,cuda
 cfg_mnet_L0_seed1,C:\Users\CSITOCT\Desktop\object_detection\runs\cfg_mnet_s1\final.pth,0,0.8873089689920075,0.8580329560447192,0.6924298247639471,19.8,cuda
 cfg_mnet_L0_seed7,C:\Users\CSITOCT\Desktop\object_detection\runs\cfg_mnet_s7\final.pth,0,0.8891142373804811,0.8592767279383747,0.6951478763531691,20.1,cuda
+cfg_mnet_fixL4_nossh_L4_seed0,runs/cfg_mnet_fixL4_nossh_s0/final.pth,4,0.8807571914065103,0.8530132615097324,0.6836469914799229,22.0,cuda
+cfg_mnet_fixL1_nossh_L1_seed0,runs/cfg_mnet_fixL1_nossh_s0/final.pth,1,0.8732062739940302,0.8444945698211805,0.667051135052439,20.1,cuda
+cfg_mnet_fixL4_nossh_L4_seed1,runs/cfg_mnet_fixL4_nossh_s1/final.pth,4,0.8855280586336537,0.8572769543443957,0.6895808238309733,18.1,cuda
+cfg_mnet_fixL4_nossh_L4_seed7,runs/cfg_mnet_fixL4_nossh_s7/final.pth,4,0.8845078839167372,0.8562018942828049,0.6846835812478033,18.9,cuda
