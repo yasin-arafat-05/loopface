@@ -6,3 +6,6 @@ cfg_mnet_loop_nossh_L6_e250,runs_e250/cfg_mnet_loop_nossh_s0/final.pth,6,0.90054
 cfg_mnet_loop_nossh_L8_e250,runs_e250/cfg_mnet_loop_nossh_s0/final.pth,8,0.9015387070142288,0.8734611162986149,0.7155779657871625,2.4,cuda
 cfg_mnet_loop_nossh_L12_e250,runs_e250/cfg_mnet_loop_nossh_s0/final.pth,12,0.899582905822361,0.8721040746399732,0.7137618389259947,2.8,cuda
 cfg_mnet_loop_nossh_L16_e250,runs_e250/cfg_mnet_loop_nossh_s0/final.pth,16,0.899294757553092,0.872254562949643,0.7137796339467029,3.2,cuda
+cfg_mnet_L0_e250_seed1,runs_e250/cfg_mnet_s1/last.pth,0,0.9040900955565014,0.8785496942281231,0.7344497963693208,3.2,cuda
+cfg_mnet_L0_e250_seed7,runs_e250/cfg_mnet_s7/last.pth,0,0.9016960924727183,0.8673410597161723,0.7366675562090855,3.2,cuda
+cfg_mnet_L0_e250_seed0,runs_e250/cfg_mnet_s0/last.pth,0,0.9048697923046444,0.8794017666986946,0.7373318872900203,1.9,cuda
